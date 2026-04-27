@@ -1,10 +1,140 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-TW">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ian 吃著美食看3C</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Noto Sans TC", sans-serif;
+            background: #111;
+            color: #fff;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff7a18, #ff3d3d);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #222;
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        /* ⭐ 關鍵：讓分類對齊 */
+        .list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .list li {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            width: 150px;
+            flex-shrink: 0;
+        }
+
+        .desc::before {
+            content: "｜ ";
+        }
+
+        .coming-soon {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            opacity: 0.5;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>網站建置中 🚧</h1>
-    <p>很快就會上線，敬請期待！</p>
+
+<header>
+    <h1>🍜 Ian 吃著美食看3C 💻</h1>
+    <p>生活 × 美食 × 3C｜把日常過得有點講究</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>👋 關於我</h2>
+        <p>
+            我是 Ian，喜歡把日常過得有點儀式感。  
+            一邊吃美食，一邊體驗3C，記錄值得分享的生活片段。
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🔥 內容方向</h2>
+
+        <ul class="list">
+            <li>
+                <span class="title">🧠 生活分享</span>
+                <span class="desc">日常觀察、體驗與想法</span>
+            </li>
+            <li>
+                <span class="title">🍔 美食開箱</span>
+                <span class="desc">吃什麼</span>
+            </li>
+            <li>
+                <span class="title">💻 3C體驗</span>
+                <span class="desc">真實使用心得</span>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="card">
+        <h2>📝 最新文章</h2>
+        <p class="coming-soon">內容準備中，敬請期待 🚀</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Ian 吃著美食看3C
+</footer>
+
 </body>
 </html>
